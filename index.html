@@ -1,0 +1,41 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Todo List For You</title>\
+  <link rel="stylesheet" href="css/style.css" />
+</head>
+<body>
+  <div class="container">
+    <div class="todo-app">
+      <h2>Todo List</h2>
+      <div class="input-row">
+        <input type="text" id="taskInput" placeholder="Add a todo..." />
+        <input type="date" id="dueDate" />
+        <button onclick="addTask()">+</button>
+      </div>
+      <button id="filterBtn" onclick="filterTasks()">FILTER</button>
+      <button id="deleteAllBtn" onclick="deleteAll()">DELETE ALL</button>
+      
+      <table>
+        <thead>
+          <tr>
+            <th>TASK</th>
+            <th>DUE DATE</th>
+            <th>STATUS</th>
+            <th>ACTIONS</th>
+          </tr>
+        </thead>
+        <tbody id="taskList">
+          <tr>
+            <td colspan="4" class="no-task">No task found</td>
+          </tr>
+        </tbody>
+      </table>
+    </div>
+  </div>
+
+  <script src="javascript/script.js"></script>
+</body>
+</html>
